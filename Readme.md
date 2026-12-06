@@ -556,11 +556,17 @@ Potential improvements include:
 - Battery and power-consumption monitoring.
 
 ---
-Contributers:
--Solidsilvr
--gladwinyvesmicheal
--Waterlaww
--AdwaithSachin
 
-      | AI USAGE DISCLAIMER |
+Contributers:
+
+- Solidsilvr
+- gladwinyvesmicheal
+- Waterlaww
+- AdwaithSachin
+
+ ---
+ 
+   | AI USAGE DISCLAIMER |
 A Variety of agents was used in the development of the Project.
+
+ ---
