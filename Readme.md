@@ -557,7 +557,10 @@ Potential improvements include:
 
 ---
 Contributers:
-Solidsilvr
-gladwinyvesmicheal
-Waterlaww
-AdwaithSachin
+-Solidsilvr
+-gladwinyvesmicheal
+-Waterlaww
+-AdwaithSachin
+
+      | AI USAGE DISCLAIMER |
+A Variety of agents was used in the development of the Project.
